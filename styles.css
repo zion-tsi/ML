@@ -48,7 +48,7 @@ div[data-testid="stAlert"] { border-radius: 12px; }
 div[data-testid="stExpander"] { background: white; border: 1px solid var(--line); border-radius: 12px; }
 
 .info-card {
-  background: rgb(63, 59, 59); border: 1px solid var(--line); border-left: 4px solid var(--teal);
+  background: rgb(212, 209, 209); border: 1px solid var(--line); border-left: 4px solid var(--teal);
   border-radius: 12px; padding: 16px 18px; margin: 8px 0 14px;
 }
 .info-card strong { color: var(--navy); }
