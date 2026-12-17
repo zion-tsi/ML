@@ -1,0 +1,67 @@
+{
+  "target": "HBsAg",
+  "positive_class": 1,
+  "negative_class": 0,
+  "all_features": [
+    "sex",
+    "age",
+    "jaundice",
+    "abdomenal swelling",
+    "abdomenal pain",
+    "vomiting",
+    "weight loss",
+    "pruritus",
+    "oedema",
+    "muscle/joint ache"
+  ],
+  "selected_features_7": [
+    "muscle/joint ache",
+    "weight loss",
+    "abdomenal pain",
+    "pruritus",
+    "oedema",
+    "abdomenal swelling",
+    "vomiting"
+  ],
+  "deployed_model": "artifacts/hbsag_model_7_features.joblib",
+  "model_type": "RandomForestClassifier in scikit-learn Pipeline",
+  "selection_method": "Permutation importance on training split",
+  "optimization": "RandomizedSearchCV, 5-fold StratifiedKFold, F1 scoring",
+  "best_parameters_10_features": {
+    "model__n_estimators": 300,
+    "model__min_samples_split": 10,
+    "model__min_samples_leaf": 2,
+    "model__max_features": "sqrt",
+    "model__max_depth": 20,
+    "model__criterion": "entropy"
+  },
+  "best_parameters_7_features": {
+    "model__n_estimators": 500,
+    "model__min_samples_split": 15,
+    "model__min_samples_leaf": 4,
+    "model__max_features": "sqrt",
+    "model__max_depth": 8,
+    "model__criterion": "entropy"
+  },
+  "test_metrics": [
+    {
+      "Model": "Tuned RF - 10 features",
+      "Features": 10,
+      "Accuracy": 0.9425162689804772,
+      "Precision_positive": 0.9533333333333334,
+      "Recall_positive": 0.93058568329718,
+      "F1_positive": 0.9418221734357849,
+      "ROC_AUC": 0.9782892043609808
+    },
+    {
+      "Model": "Tuned RF - selected 7 features",
+      "Features": 7,
+      "Accuracy": 0.8926247288503254,
+      "Precision_positive": 0.9330143540669856,
+      "Recall_positive": 0.8459869848156182,
+      "F1_positive": 0.8873720136518771,
+      "ROC_AUC": 0.9509695512443478
+    }
+  ],
+  "warning": "Research/education only; not a clinical diagnostic tool."
+}
